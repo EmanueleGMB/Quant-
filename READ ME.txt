@@ -1,0 +1,20 @@
+# Options Stress Test
+
+Stress test di un piccolo portafoglio di opzioni europee con il modello Black-Scholes-Merton.
+
+## Cosa fa
+- Prezza call e put e calcola delta, gamma, vega e theta.
+- Aggrega le Greeks a livello di portafoglio.
+- Costruisce una griglia di scenari (prezzo del sottostante x volatilità) con rivalutazione completa.
+- Confronta il risultato con l'approssimazione delta-gamma-vega e mostra l'errore.
+- Mostra l'effetto del passare del tempo (theta).
+
+## Uso
+    pip install -r requirements.txt
+    python stress_test.py
+
+## Limiti
+- Il modello prezza opzioni europee; le opzioni su azioni USA sono americane.
+- Volatilità costante e uguale per tutte le opzioni (nessuno smile o skew).
+- Prezzo e volatilità sono shockati in modo indipendente.
+- Tasso e dividendi sono costanti.
